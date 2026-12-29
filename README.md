@@ -14,15 +14,7 @@ Les commandes se tapent dans **PowerShell**.
 | Composer | 2 | https://getcomposer.org/download/ |
 | MySQL | 8 | https://dev.mysql.com/downloads/installer/ |
 
-Le plus simple pour PHP et Composer ensemble : ouvrir PowerShell et lancer
-
-```powershell
-Set-ExecutionPolicy Bypass -Scope Process -Force; [System.Net.ServicePointManager]::SecurityProtocol = [System.Net.ServicePointManager]::SecurityProtocol -bor 3072; iex ((New-Object System.Net.WebClient).DownloadString('https://php.new/install/windows/8.5'))
-```
-
-Pendant l'installation de MySQL, notez le **mot de passe de l'utilisateur root**.
-
-Fermez puis rouvrez PowerShell, et vérifiez :
+Vérifiez :
 
 ```powershell
 php -v
